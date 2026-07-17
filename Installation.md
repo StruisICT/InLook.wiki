@@ -42,3 +42,9 @@ Download `InLook-<version>-universal.dmg` (works on Apple Silicon and Intel), or
 ```sh
 brew install --cask inlook
 ```
+
+> **Gatekeeper note:** signed + notarized builds are coming. Until then the
+> `.dmg` is unsigned, so on first launch macOS may say InLook "is damaged" or
+> "cannot be verified." Open it once with **right-click → Open → Open**, or run
+> `xattr -dr com.apple.quarantine /Applications/InLook.app`. This is a one-time
+> step.
