@@ -27,9 +27,9 @@ Attachments are listed but inert until you act. Saving is always an explicit **S
 
 InLook has **no telemetry and phones nothing home**. Email content stays on your machine.
 
-The **only** time InLook makes a network connection is if you explicitly opt in to the update check (Windows only). On first run it asks once. If you say yes, it occasionally contacts `github.com` over HTTPS — using **Windows' own secure connection stack, with no third-party HTTP or TLS code compiled in** — to read the latest release tag and, at most once per version, tell you a newer version exists. It never downloads or installs anything, and sends no information about you or your email. If you say no (or never opt in), InLook makes no network connection at all.
+InLook only ever contacts the network to check for a newer version (Windows only), and only when you ask it to. You can check **manually any time** via **About → "Check for updates"**, and on first run InLook also asks once whether to check automatically on startup. In every case it contacts `github.com` over HTTPS using **Windows' own secure connection stack, with no third-party HTTP or TLS code compiled in**, reads only the latest release tag, and **never downloads or installs anything** or sends any information about you or your email.
 
-You can change your choice any time via the registry value `HKCU\Software\StruisICT\InLook\UpdateCheckEnabled` (`0` = off, `1` = on).
+The automatic-check preference is remembered per user; the manual **Check for updates** menu item always works regardless.
 
 ## Code signing
 
