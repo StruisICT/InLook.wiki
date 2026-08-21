@@ -13,7 +13,7 @@ HTML email bodies are rendered with **two independent layers of containment**:
 1. An **empty-sandbox iframe** (`sandbox=""`) — this disables scripts, forms, popups, top-navigation, downloads, and same-origin access, unconditionally.
 2. A strict **Content-Security-Policy** inside that iframe — no remote anything; inline `data:` images only.
 
-If one layer were ever bypassed, the other still contains the content. On top of that, every header, address, subject, and attachment name is HTML-escaped, so nothing from the email can inject markup into InLook's own interface. No script from email content ever runs.
+If one layer were ever bypassed, the other still contains the content. On top of that, every header, address, subject, and attachment name is HTML-escaped, so nothing from the email can inject markup into InLook's own interface. No script from email content ever runs. The opt-in [technical details panel](Usage#technical-details-power-user-view) is display-only and follows the same escaping rules.
 
 ## No remote content
 
@@ -31,9 +31,15 @@ InLook only ever contacts the network to check for a newer version (Windows only
 
 The automatic-check preference is remembered per user; the manual **Check for updates** menu item always works regardless.
 
-## Code signing
+## Build integrity
 
-Windows release binaries are Authenticode-signed via [SignPath Foundation](https://signpath.org/)'s free open-source program. Builds are produced from source by GitHub Actions and signed per release after manual approval.
+Every release is built from source in public GitHub Actions CI. Each binary carries a **SLSA build-provenance attestation** and a **CycloneDX SBOM**, so you can verify a download was produced from this repository's source and not tampered with:
+
+```sh
+gh attestation verify inlook-<version>-x86_64.msi --repo StruisICT/InLook
+```
+
+> **Code signing:** Windows and macOS release binaries are **not yet code-signed**. Until then, Windows SmartScreen may warn on first run and macOS Gatekeeper blocks the unsigned `.dmg` (see the [Installation](Installation) notes for the one-time bypass). Signed builds are planned; the verifiable build provenance above is the current integrity guarantee.
 
 ## Reporting an issue
 

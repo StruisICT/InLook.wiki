@@ -1,6 +1,6 @@
 # Building from source
 
-InLook is a small Rust project. You need a recent stable toolchain (built with 1.95; the minimum supported is **1.74**).
+InLook is a small Rust project. You need a recent stable toolchain; the **minimum supported Rust version (MSRV) is 1.88**, verified in CI (the `mail-parser` and `icu` dependencies pull the floor up).
 
 ```sh
 git clone https://github.com/StruisICT/InLook

@@ -9,6 +9,9 @@ Not unless you opt in to update checks (Windows). Otherwise it makes no network 
 **Why are images in some emails not showing?**
 Remote images (loaded from a server) are blocked on purpose, to stop tracking. Images *embedded* in the message display normally.
 
+**Can I see the raw headers, routing, or MIME/MAPI structure?**
+Yes — click **⚙ Technical details** under the subject line for all headers, the raw source, the `Received:` path, SPF/DKIM/DMARC results, and the MIME/MAPI structure. See [Usage](Usage#technical-details-power-user-view).
+
 **It says WebView2 is missing on Windows.**
 Install the free Microsoft Edge WebView2 Runtime and reopen the email. Windows 10/11 usually already have it.
 
@@ -20,6 +23,12 @@ That message stores its body only as compressed RTF (rare, old Outlook). Headers
 
 **How do I make InLook the default for `.eml`/`.msg`?**
 Run `inlook register` (elevated) on Windows, then click **Set default**. See [Installation](Installation#make-inlook-your-default-email-file-viewer).
+
+**How do I deploy InLook across many Windows machines?**
+Use the per-machine `.msi` with a silent install (`msiexec /i inlook-<version>-x86_64.msi /qn`) via Group Policy, Intune, SCCM, or PDQ. It is self-contained (no VCRedist). See [Installation → Enterprise / IT deployment](Installation#enterprise--it-deployment-silent-per-machine).
+
+**Is it code-signed?**
+Not yet — Windows/macOS builds are currently unsigned, but every release ships with a verifiable SLSA build-provenance attestation and an SBOM. See [Security & privacy](Security-and-Privacy#build-integrity).
 
 **How do I update?**
 `winget upgrade StruisICT.InLook`, or download the latest [release](https://github.com/StruisICT/InLook/releases).

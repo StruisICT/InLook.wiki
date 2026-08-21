@@ -12,6 +12,8 @@ InLook detects the format by the file's contents (the compound-file signature), 
 
 For every format: sender, To/Cc, subject, date, the message body (HTML preferred, else plain text), inline `cid:` images, and the attachment list (with save / open actions).
 
+For the plumbing — all headers, the MIME/MAPI structure, the `Received:` delivery path, and SPF/DKIM/DMARC results — open the **⚙ Technical details** panel (see [Usage](Usage#technical-details-power-user-view)).
+
 ## Known limitation: RTF-only `.msg` bodies
 
 A few very old Outlook messages store their body *only* as compressed RTF, with no HTML or plain-text copy. InLook shows those messages' headers and attachment list with an empty body. Modern `.msg` files always include an HTML or text body and render fully.
