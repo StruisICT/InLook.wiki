@@ -13,7 +13,7 @@ Opening an attached email (a message inside a message) opens it in a **new InLoo
 
 ## Reading the message
 
-The window shows the sender, To/Cc, subject, and date, then the body — the HTML part when present (sandboxed; see [Security & privacy](Security-and-Privacy)), otherwise plain text. Inline `cid:` images embedded in the message display normally; remote images are blocked.
+The window shows the sender, To/Cc, subject, and date, then the body — the HTML part when present (sandboxed; see [Security & privacy](Security-and-Privacy)), otherwise plain text. Inline `cid:` images embedded in the message display normally. Remote images (hosted on a server) are blocked by default; when a message uses them a **“Load images”** banner appears above the body — click it to fetch that message’s remote images (a per-message choice).
 
 **Attachments** are listed at the bottom. Click one to **Save As** (InLook never auto-runs an attachment); attached emails open in a new window.
 

@@ -2,7 +2,7 @@
 
 **Fast, safe viewer for `.eml` and Outlook `.msg` email files.** Free Software from [Struis ICT](https://struisict.com).
 
-InLook opens an email file in a clean native window and shows its headers, body, and attachments — without phoning home, loading remote trackers, or running any scripts the email tries to sneak in. It is a *viewer*, not a mail client: no accounts, no sending, no network (unless you opt in to update checks). A one-click **⚙ Technical details** panel gives power users the full headers, routing, authentication results, and MIME/MAPI structure.
+InLook opens an email file in a clean native window and shows its headers, body, and attachments — without phoning home, loading remote trackers, or running any scripts the email tries to sneak in. It is a *viewer*, not a mail client: no accounts, no sending, no network (unless you opt in to update checks). A one-click **⚙ Technical details** panel gives power users the full headers, routing, authentication results, and MIME/MAPI structure. Remote images are blocked by default, with a per-message **“Load images”** toggle.
 
 ## Pages
 
@@ -17,7 +17,7 @@ InLook opens an email file in a clean native window and shows its headers, body,
 
 | | |
 |---|---|
-| **Latest version** | 1.1.1 |
+| **Latest version** | 1.2.0 |
 | **Formats** | `.eml` (RFC 822), Outlook `.msg` and `.oft` |
 | **Platforms** | Windows (MSI + exe), Linux (`.deb`, AppImage, Flatpak), macOS (universal `.dmg`), Homebrew |
 | **Install (Windows)** | `winget install StruisICT.InLook` |

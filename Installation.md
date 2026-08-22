@@ -1,6 +1,6 @@
 # Installation
 
-Pre-built binaries are attached to every [GitHub Release](https://github.com/StruisICT/InLook/releases). The current release is **1.1.1**.
+Pre-built binaries are attached to every [GitHub Release](https://github.com/StruisICT/InLook/releases). The current release is **1.2.0**.
 
 ## Windows
 
@@ -35,16 +35,16 @@ The executable **statically links the Visual C++ runtime**, so the MSI is self-c
 
 ```powershell
 # Silent per-machine install (run elevated / as SYSTEM)
-msiexec /i inlook-1.1.1-x86_64.msi /qn
+msiexec /i inlook-1.2.0-x86_64.msi /qn
 
 # ...with a verbose log, for troubleshooting a rollout
-msiexec /i inlook-1.1.1-x86_64.msi /qn /l*v inlook-install.log
+msiexec /i inlook-1.2.0-x86_64.msi /qn /l*v inlook-install.log
 
 # ...to a custom directory
-msiexec /i inlook-1.1.1-x86_64.msi /qn APPLICATIONFOLDER="D:\Apps\InLook"
+msiexec /i inlook-1.2.0-x86_64.msi /qn APPLICATIONFOLDER="D:\Apps\InLook"
 
 # Silent uninstall
-msiexec /x inlook-1.1.1-x86_64.msi /qn
+msiexec /x inlook-1.2.0-x86_64.msi /qn
 ```
 
 Via winget: `winget install --scope machine StruisICT.InLook`.

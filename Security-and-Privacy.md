@@ -15,9 +15,11 @@ HTML email bodies are rendered with **two independent layers of containment**:
 
 If one layer were ever bypassed, the other still contains the content. On top of that, every header, address, subject, and attachment name is HTML-escaped, so nothing from the email can inject markup into InLook's own interface. No script from email content ever runs. The opt-in [technical details panel](Usage#technical-details-power-user-view) is display-only and follows the same escaping rules.
 
-## No remote content
+## Remote content
 
-Remote images and tracking pixels are blocked — opening a message never tells the sender you read it. Embedded (`cid:`) images still display, because they are rendered from bytes inside the message itself, never fetched.
+Remote images and tracking pixels are **blocked by default** — opening a message never silently tells the sender you read it. Embedded (`cid:`) images still display, because they are rendered from bytes inside the message itself, never fetched.
+
+When a message references remote images, InLook shows a **“Load images”** banner above the body. Clicking it fetches *that message’s* remote images on demand — a per-message choice that resets when you open another message. Only images are ever loaded this way; scripts, remote fonts, stylesheets, and other remote resources stay blocked regardless.
 
 ## Attachments
 

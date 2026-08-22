@@ -7,7 +7,7 @@ No. It is a viewer only — no accounts, no sending, no mailbox access.
 Not unless you opt in to update checks (Windows). Otherwise it makes no network connection — remote images in emails are blocked too. See [Security & privacy](Security-and-Privacy).
 
 **Why are images in some emails not showing?**
-Remote images (loaded from a server) are blocked on purpose, to stop tracking. Images *embedded* in the message display normally.
+Remote images (loaded from a server) are blocked by default to stop tracking. When a message uses them, InLook shows a **“Load images”** banner — click it to fetch that message’s remote images. Images *embedded* in the message (`cid:`) always display.
 
 **Can I see the raw headers, routing, or MIME/MAPI structure?**
 Yes — click **⚙ Technical details** under the subject line for all headers, the raw source, the `Received:` path, SPF/DKIM/DMARC results, and the MIME/MAPI structure. See [Usage](Usage#technical-details-power-user-view).
